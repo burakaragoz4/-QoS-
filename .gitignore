@@ -1,0 +1,25 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.Python
+
+# Sanal ortam
+.venv/
+venv/
+env/
+
+# Üretilen çıktılar
+*.png
+qos_rl_comparison.png
+
+# Rapor / teslim dosyaları (GitHub'a değil, e-posta arşivine gider)
+*.docx
+*.pdf
+ASM510_Ara_Rapor.docx
+
+# Editör / işletim sistemi
+.DS_Store
+.vscode/
+.idea/
